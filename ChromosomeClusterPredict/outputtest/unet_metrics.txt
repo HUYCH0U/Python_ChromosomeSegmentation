@@ -1,0 +1,6 @@
+Samples: 16543
+Accuracy: 0.98005
+Macro-F1: 0.94498
+overlapping: F1 = 0.94879
+single: F1 = 0.99312
+touching: F1 = 0.89302
